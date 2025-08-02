@@ -1,0 +1,332 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="/css/style.css" />
+    <link rel="icon" type="image/png" href="/images/az-black.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+      integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <title>Home</title>
+  </head>
+  <body>
+    <header>
+      <nav class="navbar">
+        <div class="container">
+          <div class="logo">
+            <a href="home.html">
+              <img src="/images/az-black.svg" alt="Arizona Tourism Logo" />
+            </a>
+          </div>
+
+          <div class="main-menu">
+            <ul>
+              <li class="dropdown">
+                <a
+                  href="destinations.html"
+                  aria-haspopup="true"
+                  aria-expanded="false"
+                >
+                  Destinations
+                  <i class="fa-solid fa-caret-down" aria-hidden="true"></i>
+                </a>
+                <ul class="dropdown-menu" role="menu">
+                  <li>
+                    <a href="gc-page.html" role="menuitem">Grand Canyon</a>
+                  </li>
+                  <li><a href="sedona-page.html" role="menuitem">Sedona</a></li>
+                  <li>
+                    <a href="monument-valley-page.html" role="menuitem"
+                      >Monument Valley</a
+                    >
+                  </li>
+                  <li>
+                    <a href="antelope-canyon.html" role="menuitem"
+                      >Antelope Canyon</a
+                    >
+                  </li>
+                  <li>
+                    <a href="havasu-falls.html" role="menuitem">Havasu Falls</a>
+                  </li>
+                  <li>
+                    <a href="meteor-crater.html" role="menuitem"
+                      >Meteor Crater</a
+                    >
+                  </li>
+                  <li>
+                    <a href="petrified-forest.html" role="menuitem"
+                      >Petrified Forest National Park</a
+                    >
+                  </li>
+                </ul>
+              </li>
+              <li><a href="about.html">About Us</a></li>
+            </ul>
+          </div>
+
+          <div class="nav-btn">
+            <a class="btn btn-border" href="contact.html">
+              <i class="fa-solid fa-phone" aria-hidden="true"></i> Contact Us
+            </a>
+          </div>
+
+          <button
+            class="ham-menu"
+            aria-label="Mobile Menu"
+            aria-expanded="false"
+          >
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+
+        <div class="off-screen-menu">
+          <ul>
+            <li><a href="destinations.html">Destinations</a></li>
+            <li><a href="#">About Us</a></li>
+            <li>
+              <a href="contact.html" class="btn btn-border text-center">
+                <i class="fa-solid fa-phone"></i> Contact Us
+              </a>
+            </li>
+          </ul>
+        </div>
+      </nav>
+    </header>
+
+    <section class="destination-hero" data-destination="grand-canyon">
+      <div class="container">
+        <h1 class="text-xxl">Grand Canyon National Park</h1>
+        <p class="text-lg">One of the World's Natural Wonders</p>
+      </div>
+    </section>
+
+    <section class="destination-experiences">
+      <div class="container">
+        <h2>Unforgettable Experiences</h2>
+
+        <div class="experience-grid">
+          <article class="experience-card">
+            <img
+              src="/images/grand-canyon/gc-hiking-card.jpg"
+              alt="Hiking in Grand Canyon"
+              loading="lazy"
+            />
+            <div class="card-content">
+              <h3>Hiking Adventures</h3>
+              <p>
+                Explore trails like Bright Angel and South Kaibab, ranging from
+                easy rim walks to challenging inner canyon hikes.
+              </p>
+              <ul class="experience-details">
+                <li><i class="fa-solid fa-clock"></i> 1-2 days recommended</li>
+                <li>
+                  <i class="fas fa-mountain"></i> Various difficulty levels
+                </li>
+              </ul>
+              <a href="contact.html" class="btn btn-sunset">Book Now</a>
+            </div>
+          </article>
+
+          <article class="experience-card">
+            <img
+              src="/images/grand-canyon/gc-rafting-card.jpg"
+              alt="Whitewater rafting"
+              loading="lazy"
+            />
+            <div class="card-content">
+              <h3>Colorado River Rafting</h3>
+              <p>
+                Navigate the mighty Colorado through thrilling rapids and calm
+                stretches with breathtaking canyon views.
+              </p>
+              <ul class="experience-details">
+                <li>
+                  <i class="fa-solid fa-clock"></i> Half-day to 2-week trips
+                </li>
+                <li><i class="fas fa-water"></i> Class I-IV rapids</li>
+              </ul>
+              <a href="contact.html" class="btn btn-sunset">Book Now</a>
+            </div>
+          </article>
+
+          <article class="experience-card">
+            <img
+              src="/images/grand-canyon/gc-helicopter-card.jpg"
+              alt="Helicopter tour"
+              loading="lazy"
+            />
+            <div class="card-content">
+              <h3>Scenic Air Tours</h3>
+              <p>
+                Soar above the canyon for unparalleled aerial perspectives of
+                this natural wonder.
+              </p>
+              <ul class="experience-details">
+                <li><i class="fa-solid fa-clock"></i> 30-50 minute flights</li>
+                <li><i class="fas fa-plane"></i> Departures daily</li>
+              </ul>
+              <a href="contact.html" class="btn btn-sunset">Book Now</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="destination-overview">
+      <div class="container">
+        <div class="overview-content">
+          <h2 class="text-xl">A Geological Masterpiece</h2>
+          <p class="text-md">
+            The Grand Canyon is a 277-mile-long canyon carved by the Colorado
+            River, revealing nearly 2 billion years of Earth's geological
+            history. Its overwhelming size and intricate landscape offer some of
+            the most spectacular vistas in the world.
+          </p>
+
+          <div class="key-facts">
+            <div class="fact-card">
+              <i class="fa-solid fa-map-location-dot"></i>
+              <h3>Location</h3>
+              <p>Northern Arizona</p>
+            </div>
+            <div class="fact-card">
+              <i class="fas fa-arrows-alt-v"></i>
+              <h3>Depth</h3>
+              <p>Over 1 mile (1.83 km)</p>
+            </div>
+            <div class="fact-card">
+              <i class="fa-solid fa-calendar"></i>
+              <h3>Best Time to Visit</h3>
+              <p>March-May & Sept-Nov</p>
+            </div>
+          </div>
+        </div>
+        <div class="overview-image">
+          <img
+            src="/images/grand-canyon/gc-panorama2.jpg"
+            alt="Panoramic view of Grand Canyon"
+            loading="lazy"
+          />
+        </div>
+      </div>
+    </section>
+
+    <section class="travel-tips">
+      <div class="container">
+        <h2>Essential Travel Tips</h2>
+        <div class="tips-grid">
+          <div class="tip-card">
+            <img src="images/sun-icon.svg" alt="Sun" width="40" />
+            <h3>Weather Preparedness</h3>
+            <p>
+              The South Rim is 7,000 feet above sea level with temperatures 20°F
+              cooler than at the river. Pack layers!
+            </p>
+          </div>
+          <div class="tip-card">
+            <img src="images/park.svg" alt="Parking" width="40" />
+            <h3>Park Entrance</h3>
+            <p>
+              $35 per vehicle (valid 7 days). Consider the annual America the
+              Beautiful pass for $80 if visiting multiple parks.
+            </p>
+          </div>
+          <div class="tip-card">
+            <img src="images/camera.svg" alt="Culture" width="40" />
+            <h3>Best Photo Spots</h3>
+            <p>
+              Mather Point at sunrise, Hopi Point at sunset, and Moran Point for
+              panoramic views.
+            </p>
+          </div>
+          <div class="tip-card">
+            <img src="images/shuttle.svg" alt="Culture" width="40" />
+            <h3>Shuttle Services</h3>
+            <p>
+              Free shuttle buses operate on four routes along the South Rim from
+              March-November.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="plan-trip">
+      <div class="container-sm">
+        <h2>Plan Your Arizona Adventure</h2>
+        <p>
+          Customize your perfect trip with our free tools and local expertise
+        </p>
+
+        <div class="trip-options">
+          <div class="trip-card">
+            <img src="images/plan2-icon.svg" alt="Itinerary" />
+            <h3>Book Now!</h3>
+            <p>Secure your spots instantly with exclusive deals</p>
+            <a href="contact.html" class="btn btn-border">Reserve Your Spot</a>
+          </div>
+
+          <div class="trip-card">
+            <img src="images/guide-icon.svg" alt="Guide" />
+            <h3>Snag Local Secrets</h3>
+            <p>Get the PDF every Arizona traveler wishes they had</p>
+            <a href="#" class="btn btn-dark">Get Yours Free</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-content">
+          <img
+            src="/images/az-white.svg"
+            alt="Arizona Tourism"
+            class="footer-logo"
+          />
+
+          <div class="footer-links">
+            <a href="/destinations.html">Destinations</a>
+            <a href="/about.html">About</a>
+            <a href="/contact.html">Contact</a>
+          </div>
+
+          <div class="footer-social">
+            <a href="#" aria-label="Instagram"
+              ><i class="fab fa-instagram"></i
+            ></a>
+            <a href="#" aria-label="Facebook"
+              ><i class="fab fa-facebook-f"></i
+            ></a>
+            <a href="#" aria-label="X"
+              ><i class="fa-brands fa-x-twitter"></i
+            ></a>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>&copy; 2025 Arizona Tourism. All rights reserved.</p>
+          <div class="legal-links">
+            <a href="/privacy.html">Privacy</a>
+            <a href="/terms.html">Terms</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="/js/ham-menu.js"></script>
+  </body>
+</html>

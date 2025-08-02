@@ -1,0 +1,328 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="/css/style.css" />
+    <link rel="icon" type="image/png" href="/images/az-black.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+      integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <title>Home</title>
+  </head>
+  <body>
+    <header>
+      <nav class="navbar">
+        <div class="container">
+          <div class="logo">
+            <a href="home.html">
+              <img src="/images/az-black.svg" alt="Arizona Tourism Logo" />
+            </a>
+          </div>
+
+          <div class="main-menu">
+            <ul>
+              <li class="dropdown">
+                <a
+                  href="destinations.html"
+                  aria-haspopup="true"
+                  aria-expanded="false"
+                >
+                  Destinations
+                  <i class="fa-solid fa-caret-down" aria-hidden="true"></i>
+                </a>
+                <ul class="dropdown-menu" role="menu">
+                  <li>
+                    <a href="gc-page.html" role="menuitem">Grand Canyon</a>
+                  </li>
+                  <li><a href="sedona-page.html" role="menuitem">Sedona</a></li>
+                  <li>
+                    <a href="monument-valley-page.html" role="menuitem"
+                      >Monument Valley</a
+                    >
+                  </li>
+                  <li>
+                    <a href="antelope-canyon.html" role="menuitem"
+                      >Antelope Canyon</a
+                    >
+                  </li>
+                  <li>
+                    <a href="havasu-falls.html" role="menuitem">Havasu Falls</a>
+                  </li>
+                  <li>
+                    <a href="meteor-crater.html" role="menuitem"
+                      >Meteor Crater</a
+                    >
+                  </li>
+                  <li>
+                    <a href="petrified-forest.html" role="menuitem"
+                      >Petrified Forest National Park</a
+                    >
+                  </li>
+                </ul>
+              </li>
+              <li><a href="about.html">About Us</a></li>
+            </ul>
+          </div>
+
+          <div class="nav-btn">
+            <a class="btn btn-border" href="contact.html">
+              <i class="fa-solid fa-phone" aria-hidden="true"></i> Contact Us
+            </a>
+          </div>
+
+          <button
+            class="ham-menu"
+            aria-label="Mobile Menu"
+            aria-expanded="false"
+          >
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+
+        <div class="off-screen-menu">
+          <ul>
+            <li><a href="destinations.html">Destinations</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li>
+              <a href="contact.html" class="btn btn-border text-center">
+                <i class="fa-solid fa-phone"></i> Contact Us
+              </a>
+            </li>
+          </ul>
+        </div>
+      </nav>
+    </header>
+
+    <section class="destination-hero" data-destination="sedona">
+      <div class="container">
+        <h1 class="text-xxl">Sedona Red Rock Country</h1>
+        <p class="text-lg">A Landscape of Vibrant Beauty and Energy</p>
+      </div>
+    </section>
+
+    <section class="destination-experiences">
+      <div class="container">
+        <h2>Unforgettable Experiences</h2>
+
+        <div class="experience-grid">
+          <article class="experience-card">
+            <img
+              src="/images/sedona/red-rock-hiking.jpg"
+              alt="Hiking in Sedona"
+              loading="lazy"
+            />
+            <div class="card-content">
+              <h3>Red Rock Hiking</h3>
+              <p>
+                Explore trails like Cathedral Rock and Devil's Bridge, offering
+                breathtaking views of Sedona's iconic formations.
+              </p>
+              <ul class="experience-details">
+                <li><i class="fa-solid fa-clock"></i> 1-4 hours recommended</li>
+                <li><i class="fas fa-mountain"></i> Moderate difficulty</li>
+              </ul>
+              <a href="contact.html" class="btn btn-sunset">Book Now</a>
+            </div>
+          </article>
+
+          <article class="experience-card">
+            <img
+              src="/images/sedona/off-road.jpg"
+              alt="Jeep tour in Sedona"
+              loading="lazy"
+            />
+            <div class="card-content">
+              <h3>Off-Road Adventures</h3>
+              <p>
+                Ride through rugged terrain on a Pink Jeep Tour to hidden vistas
+                and ancient Native American sites.
+              </p>
+              <ul class="experience-details">
+                <li><i class="fa-solid fa-clock"></i> 2-3 hour tours</li>
+                <li><i class="fas fa-road"></i> Thrilling rides</li>
+              </ul>
+              <a href="contact.html" class="btn btn-sunset">Book Now</a>
+            </div>
+          </article>
+
+          <article class="experience-card">
+            <img
+              src="/images/sedona/wellness.jpg"
+              alt="Spa in Sedona"
+              loading="lazy"
+            />
+            <div class="card-content">
+              <h3>Wellness Retreats</h3>
+              <p>
+                Rejuvenate with vortex-energy spa treatments and outdoor yoga
+                sessions with red rock views.
+              </p>
+              <ul class="experience-details">
+                <li><i class="fa-solid fa-clock"></i> 1-2 hour sessions</li>
+                <li><i class="fas fa-spa"></i> Holistic therapies</li>
+              </ul>
+              <a href="contact.html" class="btn btn-sunset">Book Now</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="destination-overview">
+      <div class="container">
+        <div class="overview-content">
+          <h2 class="text-xl">A Desert Masterpiece</h2>
+          <p class="text-md">
+            Sedona's towering red rock formations and vortex sites create a
+            unique blend of natural wonder and spiritual energy. The striking
+            contrast of crimson cliffs against blue skies has made this a
+            world-renowned destination.
+          </p>
+
+          <div class="key-facts">
+            <div class="fact-card">
+              <i class="fa-solid fa-map-location-dot"></i>
+              <h3>Location</h3>
+              <p>Northern Arizona</p>
+            </div>
+            <div class="fact-card">
+              <i class="fas fa-arrows-alt-v"></i>
+              <h3>Elevation</h3>
+              <p>4,500 feet (1,372 m)</p>
+            </div>
+            <div class="fact-card">
+              <i class="fa-solid fa-calendar"></i>
+              <h3>Best Time to Visit</h3>
+              <p>March-May & Sept-Nov</p>
+            </div>
+          </div>
+        </div>
+        <div class="overview-image">
+          <img
+            src="/images/sedona/sedona-panorama.jpg"
+            alt="Panoramic view of Sedona red rocks"
+            loading="lazy"
+          />
+        </div>
+      </div>
+    </section>
+
+    <section class="travel-tips">
+      <div class="container">
+        <h2>Essential Travel Tips</h2>
+        <div class="tips-grid">
+          <div class="tip-card">
+            <img src="images/sun-icon.svg" alt="Sun" width="40" />
+            <h3>Weather Preparedness</h3>
+            <p>
+              Days are warm but nights cool. Bring layers and sun protection.
+              Monsoon season (July-Aug) brings sudden storms.
+            </p>
+          </div>
+          <div class="tip-card">
+            <img src="images/park.svg" alt="Parking" width="40" />
+            <h3>Parking Passes</h3>
+            <p>
+              $5 Red Rock Pass required at most trailheads (valid 1 day). Free
+              at some resorts for guests.
+            </p>
+          </div>
+          <div class="tip-card">
+            <img src="images/camera.svg" alt="Culture" width="40" />
+            <h3>Best Photo Spots</h3>
+            <p>
+              Airport Mesa for sunsets, Cathedral Rock at dawn, and Bell Rock
+              for iconic compositions.
+            </p>
+          </div>
+          <div class="tip-card">
+            <img src="images/shuttle.svg" alt="Culture" width="40" />
+            <h3>Shuttle Services</h3>
+            <p>
+              Free shuttles run to popular trailheads Thu-Sun to reduce
+              congestion in limited parking areas.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="plan-trip">
+      <div class="container-sm">
+        <h2>Plan Your Arizona Adventure</h2>
+        <p>
+          Customize your perfect trip with our free tools and local expertise
+        </p>
+
+        <div class="trip-options">
+          <div class="trip-card">
+            <img src="images/plan2-icon.svg" alt="Itinerary" />
+            <h3>Book Now!</h3>
+            <p>Secure your spots instantly with exclusive deals</p>
+            <a href="contact.html" class="btn btn-border">Reserve Your Spot</a>
+          </div>
+
+          <div class="trip-card">
+            <img src="images/guide-icon.svg" alt="Guide" />
+            <h3>Snag Local Secrets</h3>
+            <p>Get the PDF every Arizona traveler wishes they had</p>
+            <a href="#" class="btn btn-dark">Get Yours Free</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-content">
+          <img
+            src="/images/az-white.svg"
+            alt="Arizona Tourism"
+            class="footer-logo"
+          />
+
+          <div class="footer-links">
+            <a href="/destinations.html">Destinations</a>
+            <a href="/about.html">About</a>
+            <a href="/contact.html">Contact</a>
+          </div>
+
+          <div class="footer-social">
+            <a href="#" aria-label="Instagram"
+              ><i class="fab fa-instagram"></i
+            ></a>
+            <a href="#" aria-label="Facebook"
+              ><i class="fab fa-facebook-f"></i
+            ></a>
+            <a href="#" aria-label="X"
+              ><i class="fa-brands fa-x-twitter"></i
+            ></a>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>&copy; 2025 Arizona Tourism. All rights reserved.</p>
+          <div class="legal-links">
+            <a href="/privacy.html">Privacy</a>
+            <a href="/terms.html">Terms</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="/js/ham-menu.js"></script>
+  </body>
+</html>

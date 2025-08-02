@@ -1,0 +1,330 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="/css/style.css" />
+    <link rel="icon" type="image/png" href="/images/az-black.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+      integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <title>Home</title>
+  </head>
+  <body>
+    <header>
+      <nav class="navbar">
+        <div class="container">
+          <div class="logo">
+            <a href="home.html">
+              <img src="/images/az-black.svg" alt="Arizona Tourism Logo" />
+            </a>
+          </div>
+
+          <div class="main-menu">
+            <ul>
+              <li class="dropdown">
+                <a
+                  href="destinations.html"
+                  aria-haspopup="true"
+                  aria-expanded="false"
+                >
+                  Destinations
+                  <i class="fa-solid fa-caret-down" aria-hidden="true"></i>
+                </a>
+                <ul class="dropdown-menu" role="menu">
+                  <li>
+                    <a href="gc-page.html" role="menuitem">Grand Canyon</a>
+                  </li>
+                  <li><a href="sedona-page.html" role="menuitem">Sedona</a></li>
+                  <li>
+                    <a href="monument-valley-page.html" role="menuitem"
+                      >Monument Valley</a
+                    >
+                  </li>
+                  <li>
+                    <a href="antelope-canyon.html" role="menuitem"
+                      >Antelope Canyon</a
+                    >
+                  </li>
+                  <li>
+                    <a href="havasu-falls.html" role="menuitem">Havasu Falls</a>
+                  </li>
+                  <li>
+                    <a href="meteor-crater.html" role="menuitem"
+                      >Meteor Crater</a
+                    >
+                  </li>
+                  <li>
+                    <a href="petrified-forest.html" role="menuitem"
+                      >Petrified Forest National Park</a
+                    >
+                  </li>
+                </ul>
+              </li>
+              <li><a href="about.html">About Us</a></li>
+            </ul>
+          </div>
+
+          <div class="nav-btn">
+            <a class="btn btn-border" href="contact.html">
+              <i class="fa-solid fa-phone" aria-hidden="true"></i> Contact Us
+            </a>
+          </div>
+
+          <button
+            class="ham-menu"
+            aria-label="Mobile Menu"
+            aria-expanded="false"
+          >
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+
+        <div class="off-screen-menu">
+          <ul>
+            <li><a href="destinations.html">Destinations</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li>
+              <a href="contact.html" class="btn btn-border text-center">
+                <i class="fa-solid fa-phone"></i> Contact Us
+              </a>
+            </li>
+          </ul>
+        </div>
+      </nav>
+    </header>
+
+    <section class="destination-hero" data-destination="antelope-canyon">
+      <div class="container">
+        <h1 class="text-xxl">Antelope Canyon</h1>
+        <p class="text-lg">Nature's Light Sculpture in Navajo Sandstone</p>
+      </div>
+    </section>
+
+    <section class="destination-experiences">
+      <div class="container">
+        <h2>Unforgettable Experiences</h2>
+
+        <div class="experience-grid">
+          <article class="experience-card">
+            <img
+              src="/images/antelope-canyon/ac-tours.jpg"
+              alt="Photography tour in Antelope Canyon"
+              loading="lazy"
+            />
+            <div class="card-content">
+              <h3>Photography Tours</h3>
+              <p>
+                Expert-led tours during peak light hours with tripod access and
+                composition guidance for capturing the canyon's magic.
+              </p>
+              <ul class="experience-details">
+                <li><i class="fa-solid fa-clock"></i> 1.5-2 hour tours</li>
+                <li><i class="fas fa-camera"></i> Professional setups</li>
+              </ul>
+              <a href="contact.html" class="btn btn-sunset">Book Now</a>
+            </div>
+          </article>
+
+          <article class="experience-card">
+            <img
+              src="/images/antelope-canyon/ac-guided.jpg"
+              alt="Hiking in Lower Antelope Canyon"
+              loading="lazy"
+            />
+            <div class="card-content">
+              <h3>Guided Hiking Adventures</h3>
+              <p>
+                Navigate the sculpted corridors of Lower Antelope Canyon with
+                Navajo guides sharing geological and cultural insights.
+              </p>
+              <ul class="experience-details">
+                <li><i class="fa-solid fa-clock"></i> 1-1.5 hour tours</li>
+                <li><i class="fas fa-stairs"></i> Ladders & narrow passages</li>
+              </ul>
+              <a href="contact.html" class="btn btn-sunset">Book Now</a>
+            </div>
+          </article>
+
+          <article class="experience-card">
+            <img
+              src="/images/antelope-canyon/ac-and-river.jpg"
+              alt="Combination tour with Horseshoe Bend"
+              loading="lazy"
+            />
+            <div class="card-content">
+              <h3>Canyon & River Combos</h3>
+              <p>
+                Pair your canyon visit with nearby wonders like Horseshoe Bend
+                or Lake Powell for a full-day adventure.
+              </p>
+              <ul class="experience-details">
+                <li><i class="fa-solid fa-clock"></i> 4-8 hour experiences</li>
+                <li>
+                  <i class="fas fa-map-marked-alt"></i> Multi-location tours
+                </li>
+              </ul>
+              <a href="contact.html" class="btn btn-sunset">Book Now</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="destination-overview">
+      <div class="container">
+        <div class="overview-content">
+          <h2 class="text-xl">A Subterranean Masterpiece</h2>
+          <p class="text-md">
+            Carved by flash floods over millennia, Antelope Canyon's swirling
+            sandstone walls create one of the world's most photographed slot
+            canyons. The Upper and Lower sections offer wave-like formations
+            that glow with ethereal light beams when the sun aligns perfectly.
+          </p>
+
+          <div class="key-facts">
+            <div class="fact-card">
+              <i class="fa-solid fa-map-location-dot"></i>
+              <h3>Location</h3>
+              <p>Page, Arizona (Navajo Land)</p>
+            </div>
+            <div class="fact-card">
+              <i class="fas fa-arrows-alt-h"></i>
+              <h3>Length</h3>
+              <p>Upper: 660 ft | Lower: 1,335 ft</p>
+            </div>
+            <div class="fact-card">
+              <i class="fa-solid fa-calendar"></i>
+              <h3>Best Time to Visit</h3>
+              <p>May-Sept (11AM-1PM for light beams)</p>
+            </div>
+          </div>
+        </div>
+        <div class="overview-image">
+          <img
+            src="/images/antelope-canyon/ac-panorama.jpg"
+            alt="Light beams in Antelope Canyon"
+            loading="lazy"
+          />
+        </div>
+      </div>
+    </section>
+
+    <section class="travel-tips">
+      <div class="container">
+        <h2>Essential Travel Tips</h2>
+        <div class="tips-grid">
+          <div class="tip-card">
+            <img src="images/sun-icon.svg" alt="Sun" width="40" />
+            <h3>Timing Is Everything</h3>
+            <p>
+              Prime viewing for light beams is May-Sept between 11AM-1PM. Book
+              these slots months in advance.
+            </p>
+          </div>
+          <div class="tip-card">
+            <img src="images/park.svg" alt="Parking" width="40" />
+            <h3>Tour Requirements</h3>
+            <p>
+              Access requires Navajo-guided tours only. No self-exploration
+              permitted in the canyon.
+            </p>
+          </div>
+          <div class="tip-card">
+            <img src="images/camera.svg" alt="Culture" width="40" />
+            <h3>Photography Prep</h3>
+            <p>
+              Bring a DSLR with wide lens (no tripods except on photo tours).
+              High ISO settings recommended.
+            </p>
+          </div>
+          <div class="tip-card">
+            <img src="images/shuttle.svg" alt="Culture" width="40" />
+            <h3>Flash Flood Awareness</h3>
+            <p>
+              Tours cancel during rain risk. The canyon can flood rapidly from
+              distant storms.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="plan-trip">
+      <div class="container-sm">
+        <h2>Plan Your Arizona Adventure</h2>
+        <p>
+          Customize your perfect trip with our free tools and local expertise
+        </p>
+
+        <div class="trip-options">
+          <div class="trip-card">
+            <img src="images/plan2-icon.svg" alt="Itinerary" />
+            <h3>Book Now!</h3>
+            <p>Secure your spots instantly with exclusive deals</p>
+            <a href="contact.html" class="btn btn-border">Reserve Your Spot</a>
+          </div>
+
+          <div class="trip-card">
+            <img src="images/guide-icon.svg" alt="Guide" />
+            <h3>Snag Local Secrets</h3>
+            <p>Get the PDF every Arizona traveler wishes they had</p>
+            <a href="#" class="btn btn-dark">Get Yours Free</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-content">
+          <img
+            src="/images/az-white.svg"
+            alt="Arizona Tourism"
+            class="footer-logo"
+          />
+
+          <div class="footer-links">
+            <a href="/destinations.html">Destinations</a>
+            <a href="/about.html">About</a>
+            <a href="/contact.html">Contact</a>
+          </div>
+
+          <div class="footer-social">
+            <a href="#" aria-label="Instagram"
+              ><i class="fab fa-instagram"></i
+            ></a>
+            <a href="#" aria-label="Facebook"
+              ><i class="fab fa-facebook-f"></i
+            ></a>
+            <a href="#" aria-label="X"
+              ><i class="fa-brands fa-x-twitter"></i
+            ></a>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>&copy; 2025 Arizona Tourism. All rights reserved.</p>
+          <div class="legal-links">
+            <a href="/privacy.html">Privacy</a>
+            <a href="/terms.html">Terms</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="/js/ham-menu.js"></script>
+  </body>
+</html>

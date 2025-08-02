@@ -1,0 +1,380 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="/css/style.css" />
+    <link rel="icon" type="image/png" href="/images/az-black.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+      integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <title>Home</title>
+  </head>
+  <body>
+    <header>
+      <nav class="navbar">
+        <div class="container">
+          <div class="logo">
+            <a href="home.html">
+              <img src="/images/az-black.svg" alt="Arizona Tourism Logo" />
+            </a>
+          </div>
+
+          <div class="main-menu">
+            <ul>
+              <li class="dropdown">
+                <a
+                  href="destinations.html"
+                  aria-haspopup="true"
+                  aria-expanded="false"
+                >
+                  Destinations
+                  <i class="fa-solid fa-caret-down" aria-hidden="true"></i>
+                </a>
+                <ul class="dropdown-menu" role="menu">
+                  <li>
+                    <a href="gc-page.html" role="menuitem">Grand Canyon</a>
+                  </li>
+                  <li><a href="sedona-page.html" role="menuitem">Sedona</a></li>
+                  <li>
+                    <a href="monument-valley-page.html" role="menuitem"
+                      >Monument Valley</a
+                    >
+                  </li>
+                  <li>
+                    <a href="antelope-canyon.html" role="menuitem"
+                      >Antelope Canyon</a
+                    >
+                  </li>
+                  <li>
+                    <a href="havasu-falls.html" role="menuitem">Havasu Falls</a>
+                  </li>
+                  <li>
+                    <a href="meteor-crater.html" role="menuitem"
+                      >Meteor Crater</a
+                    >
+                  </li>
+                  <li>
+                    <a href="petrified-forest.html" role="menuitem"
+                      >Petrified Forest National Park</a
+                    >
+                  </li>
+                </ul>
+              </li>
+              <li><a href="about.html">About Us</a></li>
+            </ul>
+          </div>
+
+          <div class="nav-btn">
+            <a class="btn btn-border" href="contact.html">
+              <i class="fa-solid fa-phone" aria-hidden="true"></i> Contact Us
+            </a>
+          </div>
+
+          <button
+            class="ham-menu"
+            aria-label="Mobile Menu"
+            aria-expanded="false"
+          >
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+
+        <div class="off-screen-menu">
+          <ul>
+            <li><a href="destinations.html">Destinations</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li>
+              <a href="contact.html" class="btn btn-border text-center">
+                <i class="fa-solid fa-phone"></i> Contact Us
+              </a>
+            </li>
+          </ul>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container">
+          <div>
+            <h2 class="text-xl">Explore the wonders of</h2>
+            <h1 class="text-xxl">Arizona</h1>
+            <p class="text-md">The cactus state is calling. Are you ready?</p>
+            <div>
+              <a href="#" class="btn btn-green">Get Started</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <section class="features">
+      <div class="container">
+        <h2>Why Explore Arizona?</h2>
+        <div class="feature-grid">
+          <div class="feature">
+            <img src="images/sun-icon.svg" alt="Sun" width="40" />
+            <h3>300+ Sunny Days</h3>
+            <p>Ideal weather for outdoor adventures year-round.</p>
+          </div>
+          <div class="feature">
+            <img src="images/canyon-icon.svg" alt="Canyon" width="40" />
+            <h3>7 Natural Wonders</h3>
+            <p>Including the Grand Canyon and Monument Valley.</p>
+          </div>
+          <div class="feature">
+            <img src="images/native-icon.svg" alt="Culture" width="40" />
+            <h3>Rich Native Culture</h3>
+            <p>Experience 22 federally recognized tribes.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="destination-cards">
+      <h2 class="cards-title">Explore Arizona's Top Destinations</h2>
+      <div class="container">
+        <!-- Card 1 -->
+        <div class="destination-card">
+          <div class="card-image">
+            <img
+              src="images/grand-canyon/gc-card.jpg"
+              alt="Grand Canyon mountains, Arizona"
+            />
+            <a
+              href="https://www.google.com/search?sca_esv=aa355e4347ca4578&sxsrf=AE3TifMkuIgi71kjunKvrtWbTnF6yUl6kQ:1753227105821&si=AMgyJEuedXoQ7ICPADCXSyTriyr2ffUHXzcmE_m54-7C4V-4722GYvoWC66JF3WqYctEUnerAISkCUlA4KBOsXBBZj39W4dSbjfg7YwkPcNvXg0pCvm7GYq-o0FdmVqpGtNrhOHtZnQuWqS5QoPQWuD-aZl-1EI45A%3D%3D&q=Grand+Canyon+National+Park+Reviews&sa=X&ved=2ahUKEwjdqOn2z9GOAxVWLEQIHeE9IgsQ0bkNegQIJBAE&biw=700&bih=722&dpr=2"
+              target="_blank"
+              class="rating"
+              ><i class="fa-brands fa-google"></i>4.8★</a
+            >
+          </div>
+          <div class="card-content">
+            <h3>Grand Canyon</h3>
+            <p>Where epic hikes meet breathtaking views</p>
+            <a href="gc-page.html" class="btn btn-sunset">Explore</a>
+          </div>
+        </div>
+        <!-- Card 2 -->
+        <div class="destination-card">
+          <div class="card-image">
+            <img src="images/sedona/sedona-card.png" alt="Sedona, Arizona" />
+            <a
+              href="https://www.yelp.com/biz/city-of-sedona-sedona"
+              target="_blank"
+              class="rating"
+              ><i class="fa-solid fa-thumbs-up"></i>4.0★</a
+            >
+          </div>
+          <div class="card-content">
+            <h3>Sedona</h3>
+            <p>Hiker's paradise among towering crimson cliffs</p>
+            <a href="sedona-page.html" class="btn btn-sunset">Explore</a>
+          </div>
+        </div>
+        <!-- Card 3 -->
+        <div class="destination-card">
+          <div class="card-image">
+            <img
+              src="images/monument-valley/monument-valley-card.jpg"
+              alt="The beautiful powell lake in Utah, Arizona"
+            />
+            <a
+              href="https://www.google.com/search?sca_esv=c29e0acc1e59cdbc&sxsrf=AE3TifMvwi6u5DrsILv-EnNVCfklPWxIwA:1753370904095&si=AMgyJEtok4lboMoUiv_nb1khKpaNQYtsWkbl-fufv_Rd2p4cXDC2vBt7nFcn53DtzjQEovw1YIoYtuRBSEWnm2TCdZsfwkc2FutNrbqLY-Tav63rYWN-FcKoebwfLzIxEBXTqHwOr4o3&q=Monument+Valley+Reviews&sa=X&ved=2ahUKEwiTvpfP59WOAxX5I0QIHVVpKAsQ0bkNegQIQhAE&biw=856&bih=832&dpr=2"
+              target="_blank"
+              class="rating"
+              ><i class="fa-brands fa-google"></i>4.7★</a
+            >
+          </div>
+          <div class="card-content">
+            <h3>Monument Valley</h3>
+            <p>One of Earth's most photographed landscapes</p>
+            <a href="monument-valley-page.html" class="btn btn-sunset"
+              >Explore</a
+            >
+          </div>
+        </div>
+        <!-- Card 4 -->
+        <div class="destination-card">
+          <div class="card-image">
+            <img
+              src="images/antelope-canyon/antelope-canyon-card.jpg"
+              alt="Antelope Canyon, Arizona"
+            />
+            <a
+              href="https://www.tripadvisor.com/Attraction_Review-g60834-d103191-Reviews-Antelope_Canyon-Page_Arizona.html"
+              target="_blank"
+              class="rating"
+              ><i class="fa-solid fa-thumbs-up"></i>4.7★</a
+            >
+          </div>
+          <div class="card-content">
+            <h3>Antelope Canyon</h3>
+            <p>Step into nature’s liquid gold cathedral</p>
+            <a href="antelope-canyon.html" class="btn btn-sunset">Explore</a>
+          </div>
+        </div>
+        <!-- Card 5 -->
+        <div class="destination-card">
+          <div class="card-image">
+            <img
+              src="images/havasu-falls/havasu-falls-card.jpg"
+              alt="Sedona, Arizona"
+            />
+            <a
+              href="https://www.tripadvisor.com/Attraction_Review-g31371-d109442-Reviews-Havasu_Falls-Supai_Arizona.html"
+              target="_blank"
+              class="rating"
+              ><i class="fa-solid fa-thumbs-up"></i>4.5★</a
+            >
+          </div>
+          <div class="card-content">
+            <h3>Havasu Falls</h3>
+            <p>The most stunning waterfall in the Southwest</p>
+            <a href="havasu-falls.html" class="btn btn-sunset">Explore</a>
+          </div>
+        </div>
+        <!-- Card 6 -->
+        <div class="destination-card">
+          <div class="card-image">
+            <img
+              src="images/meteor-crater/meteor-crater-card.jpg"
+              alt="Sedona, Arizona"
+            />
+            <a
+              href="https://www.google.com/search?sca_esv=c29e0acc1e59cdbc&sxsrf=AE3TifP3IhUGuFJ_AXGRJxrs-EbxoW0jBA:1753371825487&si=AMgyJEuedXoQ7ICPADCXSyTriyr2ffUHXzcmE_m54-7C4V-47-HKGpH9eL4YiyCbFQS-5-ZKO2TGeojMOsIwsrABi2SK3PIxi72cHs5Jd8uuazyjem2gHZIkzSa4h0lhfBbOog7g8Sa2QKDX4rVBnB7DiTbTVWWzNw%3D%3D&q=Meteor+Crater+Natural+Landmark+Reviews&sa=X&ved=2ahUKEwiE4cSG69WOAxW0lu4BHdr8HuMQ0bkNegQIKBAE&biw=710&bih=832&dpr=2"
+              target="_blank"
+              class="rating"
+              ><i class="fa-brands fa-google"></i>4.3★</a
+            >
+          </div>
+          <div class="card-content">
+            <h3>Meteor Crater</h3>
+            <p>Earth’s best-preserved impact site—50,000 years in the making</p>
+            <a href="meteor-crater.html" class="btn btn-sunset">Explore</a>
+          </div>
+        </div>
+        <!-- Card 7 -->
+        <div class="destination-card">
+          <div class="card-image">
+            <img
+              src="images/petrified-forest/petrified-forest-card.jpg"
+              alt="Sedona, Arizona"
+            />
+            <a
+              href="https://www.tripadvisor.com/Attraction_Review-g31244-d10634539-Reviews-Petrified_Forest_National_Park-Holbrook_Arizona.html"
+              target="_blank"
+              class="rating"
+              ><i class="fa-solid fa-thumbs-up"></i>4.7★</a
+            >
+          </div>
+          <div class="card-content">
+            <h3>Petrified Forest National Park</h3>
+            <p>Where ancient trees turned to stone</p>
+            <a href="petrified-forest.html" class="btn btn-sunset">Explore</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="testimonials">
+      <div class="container">
+        <h2>Traveler Stories</h2>
+        <div class="story-card">
+          <img src="images/hiker-user1.jpg" alt="Hiker at Grand Canyon" />
+          <blockquote>
+            "Hiking the South Rim at sunset changed my life. Arizona's
+            landscapes are otherworldly!"
+            <cite>- Sarah K., Colorado</cite>
+          </blockquote>
+        </div>
+
+        <div class="story-card">
+          <img src="images/hiker-user2.jpg" alt="Hiker at Grand Canyon" />
+          <blockquote>
+            "The vortex sites truly have a special energy. Perfect for
+            soul-searching."
+            <cite>- Michael T., California</cite>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <section class="plan-trip">
+      <div class="container-sm">
+        <h2>Plan Your Arizona Adventure</h2>
+        <p>
+          Customize your perfect trip with our free tools and local expertise
+        </p>
+
+        <div class="trip-options">
+          <div class="trip-card">
+            <img src="images/plan2-icon.svg" alt="Itinerary" />
+            <h3>Book Now!</h3>
+            <p>Secure your spots instantly with exclusive deals</p>
+            <a href="contact.html" class="btn btn-border">Reserve Your Spot</a>
+          </div>
+
+          <div class="trip-card">
+            <img src="images/guide-icon.svg" alt="Guide" />
+            <h3>Snag Local Secrets</h3>
+            <p>Get the PDF every Arizona traveler wishes they had</p>
+            <a href="#" class="btn btn-dark">Get Yours Free</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-content">
+          <img
+            src="/images/az-white.svg"
+            alt="Arizona Tourism"
+            class="footer-logo"
+          />
+
+          <div class="footer-links">
+            <a href="/destinations.html">Destinations</a>
+            <a href="/about.html">About</a>
+            <a href="/contact.html">Contact</a>
+          </div>
+
+          <div class="footer-social">
+            <a href="#" aria-label="Instagram"
+              ><i class="fab fa-instagram"></i
+            ></a>
+            <a href="#" aria-label="Facebook"
+              ><i class="fab fa-facebook-f"></i
+            ></a>
+            <a href="#" aria-label="X"
+              ><i class="fa-brands fa-x-twitter"></i
+            ></a>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>&copy; 2025 Arizona Tourism. All rights reserved.</p>
+          <div class="legal-links">
+            <a href="/privacy.html">Privacy</a>
+            <a href="/terms.html">Terms</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="/js/ham-menu.js"></script>
+  </body>
+</html>

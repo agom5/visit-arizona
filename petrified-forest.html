@@ -1,0 +1,335 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="/css/style.css" />
+    <link rel="icon" type="image/png" href="/images/az-black.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+      integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <title>Home</title>
+  </head>
+  <body>
+    <header>
+      <nav class="navbar">
+        <div class="container">
+          <div class="logo">
+            <a href="home.html">
+              <img src="/images/az-black.svg" alt="Arizona Tourism Logo" />
+            </a>
+          </div>
+
+          <div class="main-menu">
+            <ul>
+              <li class="dropdown">
+                <a
+                  href="destinations.html"
+                  aria-haspopup="true"
+                  aria-expanded="false"
+                >
+                  Destinations
+                  <i class="fa-solid fa-caret-down" aria-hidden="true"></i>
+                </a>
+                <ul class="dropdown-menu" role="menu">
+                  <li>
+                    <a href="gc-page.html" role="menuitem">Grand Canyon</a>
+                  </li>
+                  <li><a href="sedona-page.html" role="menuitem">Sedona</a></li>
+                  <li>
+                    <a href="monument-valley-page.html" role="menuitem"
+                      >Monument Valley</a
+                    >
+                  </li>
+                  <li>
+                    <a href="antelope-canyon.html" role="menuitem"
+                      >Antelope Canyon</a
+                    >
+                  </li>
+                  <li>
+                    <a href="havasu-falls.html" role="menuitem">Havasu Falls</a>
+                  </li>
+                  <li>
+                    <a href="meteor-crater.html" role="menuitem"
+                      >Meteor Crater</a
+                    >
+                  </li>
+                  <li>
+                    <a href="petrified-forest.html" role="menuitem"
+                      >Petrified Forest National Park</a
+                    >
+                  </li>
+                </ul>
+              </li>
+              <li><a href="about.html">About Us</a></li>
+            </ul>
+          </div>
+
+          <div class="nav-btn">
+            <a class="btn btn-border" href="contact.html">
+              <i class="fa-solid fa-phone" aria-hidden="true"></i> Contact Us
+            </a>
+          </div>
+
+          <button
+            class="ham-menu"
+            aria-label="Mobile Menu"
+            aria-expanded="false"
+          >
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+
+        <div class="off-screen-menu">
+          <ul>
+            <li><a href="destinations.html">Destinations</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li>
+              <a href="contact.html" class="btn btn-border text-center">
+                <i class="fa-solid fa-phone"></i> Contact Us
+              </a>
+            </li>
+          </ul>
+        </div>
+      </nav>
+    </header>
+
+    <section class="destination-hero" data-destination="petrified-forest">
+      <div class="container">
+        <h1 class="text-xxl">Petrified Forest National Park</h1>
+        <p class="text-lg">Where Ancient Trees Turned to Stone</p>
+      </div>
+    </section>
+
+    <section class="destination-experiences">
+      <div class="container">
+        <h2>Unforgettable Experiences</h2>
+
+        <div class="experience-grid">
+          <article class="experience-card">
+            <img
+              src="/images/petrified-forest/pf-fossil.jpg"
+              alt="Hiking among petrified wood"
+              loading="lazy"
+            />
+            <div class="card-content">
+              <h3>Fossil Discovery Hikes</h3>
+              <p>
+                Walk among giant petrified logs on trails like Crystal Forest
+                and Long Logs, with rainbow-colored quartz crystals replacing
+                the original wood.
+              </p>
+              <ul class="experience-details">
+                <li><i class="fa-solid fa-clock"></i> 0.5-3 mile trails</li>
+                <li><i class="fas fa-tree"></i> Ancient fossilized trees</li>
+              </ul>
+              <a href="contact.html" class="btn btn-sunset">Book Now</a>
+            </div>
+          </article>
+
+          <article class="experience-card">
+            <img
+              src="/images/petrified-forest/pf-desert.jpg"
+              alt="Painted Desert overlook"
+              loading="lazy"
+            />
+            <div class="card-content">
+              <h3>Painted Desert Exploration</h3>
+              <p>
+                Marvel at the vibrant striped hills of the Painted Desert, with
+                overlooks along the park's scenic drive showcasing colorful
+                badlands.
+              </p>
+              <ul class="experience-details">
+                <li><i class="fa-solid fa-clock"></i> 28-mile scenic drive</li>
+                <li><i class="fas fa-palette"></i> Striated colorful hills</li>
+              </ul>
+              <a href="contact.html" class="btn btn-sunset">Book Now</a>
+            </div>
+          </article>
+
+          <article class="experience-card">
+            <img
+              src="/images/petrified-forest/pf-history.jpg"
+              alt="Ancient pueblo ruins"
+              loading="lazy"
+            />
+            <div class="card-content">
+              <h3>Ancient Human History</h3>
+              <p>
+                Discover petroglyphs and pueblo ruins at sites like Newspaper
+                Rock and Puerco Pueblo, left by ancestral Puebloan people 1,000
+                years ago.
+              </p>
+              <ul class="experience-details">
+                <li>
+                  <i class="fa-solid fa-clock"></i> Short accessible walks
+                </li>
+                <li>
+                  <i class="fas fa-history"></i> 13,000 years of human history
+                </li>
+              </ul>
+              <a href="contact.html" class="btn btn-sunset">Book Now</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="destination-overview">
+      <div class="container">
+        <div class="overview-content">
+          <h2 class="text-xl">A Landscape Frozen in Time</h2>
+          <p class="text-md">
+            This otherworldly park protects one of the world's largest
+            concentrations of colorful petrified wood, along with striking
+            badlands and fossils dating back 225 million years to the Late
+            Triassic period when dinosaurs first appeared.
+          </p>
+
+          <div class="key-facts">
+            <div class="fact-card">
+              <i class="fa-solid fa-map-location-dot"></i>
+              <h3>Location</h3>
+              <p>Northeastern Arizona</p>
+            </div>
+            <div class="fact-card">
+              <i class="fas fa-arrows-alt-h"></i>
+              <h3>Size</h3>
+              <p>346 square miles</p>
+            </div>
+            <div class="fact-card">
+              <i class="fa-solid fa-calendar"></i>
+              <h3>Best Time to Visit</h3>
+              <p>Spring and Fall</p>
+            </div>
+          </div>
+        </div>
+        <div class="overview-image">
+          <img
+            src="/images/petrified-forest/pf-panorama.jpg"
+            alt="Colorful petrified wood logs in desert landscape"
+            loading="lazy"
+          />
+        </div>
+      </div>
+    </section>
+
+    <section class="travel-tips">
+      <div class="container">
+        <h2>Essential Travel Tips</h2>
+        <div class="tips-grid">
+          <div class="tip-card">
+            <img src="images/sun-icon.svg" alt="Sun" width="40" />
+            <h3>Weather Preparedness</h3>
+            <p>
+              High desert environment with intense sun. Summer highs reach 100°F
+              while winter nights drop below freezing.
+            </p>
+          </div>
+          <div class="tip-card">
+            <img src="images/park.svg" alt="Parking" width="40" />
+            <h3>Park Entrance</h3>
+            <p>
+              $25 per vehicle (valid 7 days). America the Beautiful passes
+              accepted.
+            </p>
+          </div>
+          <div class="tip-card">
+            <img src="images/protect-icon.svg" alt="Protection" width="40" />
+            <h3>Protect the Fossils</h3>
+            <p>
+              Removing petrified wood is illegal. Enjoy photos but leave all
+              fossils and artifacts undisturbed.
+            </p>
+          </div>
+          <div class="tip-card">
+            <img src="images/time-icon.svg" alt="Time" width="40" />
+            <h3>Visit Duration</h3>
+            <p>
+              Allow 2-3 hours minimum. Full day needed to hike multiple trails
+              and explore the entire park.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="plan-trip">
+      <div class="container-sm">
+        <h2>Plan Your Arizona Adventure</h2>
+        <p>
+          Customize your perfect trip with our free tools and local expertise
+        </p>
+
+        <div class="trip-options">
+          <div class="trip-card">
+            <img src="images/plan2-icon.svg" alt="Itinerary" />
+            <h3>Book Now!</h3>
+            <p>Secure your spots instantly with exclusive deals</p>
+            <a href="contact.html" class="btn btn-border">Reserve Your Spot</a>
+          </div>
+
+          <div class="trip-card">
+            <img src="images/guide-icon.svg" alt="Guide" />
+            <h3>Snag Local Secrets</h3>
+            <p>Get the PDF every Arizona traveler wishes they had</p>
+            <a href="#" class="btn btn-dark">Get Yours Free</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-content">
+          <img
+            src="/images/az-white.svg"
+            alt="Arizona Tourism"
+            class="footer-logo"
+          />
+
+          <div class="footer-links">
+            <a href="/destinations.html">Destinations</a>
+            <a href="/about.html">About</a>
+            <a href="/contact.html">Contact</a>
+          </div>
+
+          <div class="footer-social">
+            <a href="#" aria-label="Instagram"
+              ><i class="fab fa-instagram"></i
+            ></a>
+            <a href="#" aria-label="Facebook"
+              ><i class="fab fa-facebook-f"></i
+            ></a>
+            <a href="#" aria-label="X"
+              ><i class="fa-brands fa-x-twitter"></i
+            ></a>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>&copy; 2025 Arizona Tourism. All rights reserved.</p>
+          <div class="legal-links">
+            <a href="/privacy.html">Privacy</a>
+            <a href="/terms.html">Terms</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="/js/ham-menu.js"></script>
+  </body>
+</html>
